@@ -2,6 +2,8 @@
 
 ## Julkaisematon
 
+- Korjaus: CE-esimerkin kuvauksessa luki "Konedirektiivin mukainen riskin arviointi". Projekti alkaa 11.1.2027 ja kone luovutetaan keväällä 2027, jolloin sovelletaan koneasetusta (EU) 2023/1230 (soveltaminen alkaa 20.1.2027). Teksti korjattu.
+- Korjaus: seurantatilanteen harjoituksen suomenkielinen ratkaisuteksti "Vain kriittisen polun ylittävä osa poikkeamista siirtää loppua" → "Vain pelivaran ylittävä osa poikkeamasta siirtää loppua" (englannin- ja saksankielinen teksti olivat oikein).
 - Kopioi kuva: kuvan otsikko ja PNG-tiedoston nimi valitulla kielellä (aiemmin piirikaavion ja oskilloskoopin otsikko jäi suomeksi englannin- ja saksankielisessä kuvassa). Uusi testi KV10 tarkistaa, että jokaisen kaavion kuvassa on vain valitun kielen tekstejä.
 - Saksankielinen käyttöliittymä (FI | EN | DE -valitsin, `?lang=de`, selaimen kieli de). Termit tarkistettu saksalaisista standardeista ja alan termistöstä. Kielitestit tarkistavat, ettei saksankielisessä näkymässä ole kääntämättömiä rivejä.
 - Käyttöohje englanniksi (`docs/user-manual.md`) ja saksaksi (`docs/bedienungsanleitung.md`) omilla kuvakaappauksilla (`docs/kuvat/en/`, `docs/kuvat/de/`). `tools/rakenna_ohje.py` rakentaa kaikki kolme HTML-sivua, ja simulaattorin Käyttöohje-linkki avaa valitun kielen ohjeen.
